@@ -92,6 +92,7 @@ class YourRootClass
               type 'string'
             end
           end
+        end
         schema 'Error' do
           required ['code', 'messages']
           properties do
