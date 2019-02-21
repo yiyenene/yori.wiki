@@ -3,7 +3,7 @@
 1. Wrap Versioning Module. (not required, but recommended)
 
     ```ruby
-    OpenAPI = Yori::Schema.V3
+    OpenAPI = Yori.V3
     ```
 
 1. Define root. (Example from https://github.com/OAI/OpenAPI-Specification/blob/master/examples/v3.0/petstore.yaml)
