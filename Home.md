@@ -8,4 +8,4 @@ Wiki is now under construction.
 
 ## V3 Examples
 
-[Info Object](v3/V3_Info-Object)
+[Info Object](V3_Info-Object)

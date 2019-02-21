@@ -6,7 +6,7 @@
     OpenAPI = Yori::Schema.V3
     ```
 
-1. define root. (Example from https://github.com/OAI/OpenAPI-Specification/blob/master/examples/v3.0/petstore.yaml)
+1. Define root. (Example from https://github.com/OAI/OpenAPI-Specification/blob/master/examples/v3.0/petstore.yaml)
 
     ```ruby
     class YourRootClass
@@ -112,7 +112,7 @@
     end
     ```
 
-1. call api_docs method
+1. Call api_docs method
 
     ```ruby
     instance = YourRootClass.new
