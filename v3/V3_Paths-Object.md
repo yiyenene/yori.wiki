@@ -7,7 +7,7 @@ paths do
     get do
       description 'Returns all pets from the system that the user has access to'
       responses do
-        response '200' do
+        status '200' do
           description 'A list of pets.'
           content do
             content_type 'application/json' do

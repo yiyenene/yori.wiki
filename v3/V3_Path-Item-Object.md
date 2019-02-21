@@ -8,7 +8,7 @@ path '/pets' do
     summary 'Find pets by ID'
     operationId 'getPetsById'
     responses do
-      response '200' do
+      status '200' do
         description 'pet response'
         content do
           content_type '*/*' do
