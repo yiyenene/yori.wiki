@@ -1,4 +1,5 @@
-[Sample Source](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.0.md#info-object-example)
+[Source](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.0.md#info-object-example)
+
 ```ruby
 # Info Object Sample
 info do

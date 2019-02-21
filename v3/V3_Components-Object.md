@@ -1,4 +1,5 @@
 [Source](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.0.md#components-object-example)
+
 ```ruby
 # Components Object Sample
 components do
@@ -51,7 +52,7 @@ components do
       end
     end
   end
-  
+
   responses do
     response 'NotFound' do
       description 'Entity not found.'
@@ -70,7 +71,7 @@ components do
       end
     end
   end
-  
+
   securitySchemes do
     securityScheme 'api_key' do
       type 'apiKey'
